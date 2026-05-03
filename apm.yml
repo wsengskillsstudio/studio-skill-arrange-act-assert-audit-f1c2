@@ -1,0 +1,6 @@
+name: arrange-act-assert-audit
+display_name: "Arrange-Act-Assert Test Audit"
+description: "Audits test files to ensure they follow the Arrange-Act-Assert pattern, flagging mixed or unclear structure and suggesting refactorings for clarity."
+version: 0.0.1
+skills:
+  - .apm/skills/arrange-act-assert-audit
